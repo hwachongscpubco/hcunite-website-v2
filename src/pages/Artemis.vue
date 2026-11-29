@@ -11,7 +11,7 @@
     instagram="https://www.instagram.com/artemisfaculty/"
     hero-image="/images/Artemis/artemis_photo.jpg"
     accent-class="bg-artemis"
-    animal-title="The Wolf"
+    animal-title="Artemis: Goddess of the Hunt"
     animal-image="/images/Artemis/artemis.png"
     faculty="artemis"
     :events="events"

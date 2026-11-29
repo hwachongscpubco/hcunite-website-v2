@@ -18,7 +18,7 @@ function logoFor(name) {
 }
 
 // Complete class names, so Tailwind's scanner can see them.
-const BG = { apollo: 'bg-apollo', ares: 'bg-ares', artemis: 'bg-artemis', athena: 'bg-athena' }
+const BG = { apollo: 'bg-apollo', ares: 'bg-ares', artemis: 'bg-artemis', athena: 'bg-[#299926]' }  // Athena's logo carries its own opaque green, so the card matches it exactly
 
 const { setEl } = useRevealOnScroll()
 </script>
@@ -38,8 +38,7 @@ const { setEl } = useRevealOnScroll()
                     </div>
                 </div>
                 <div class="pt-4">
-                    <span class="block font-jakarta font-bold text-base sm:text-lg leading-snug">{{ f.name }}</span>
-                    <span class="block meta mt-1">{{ f.animal }}</span>
+                    <span class="block font-jakarta font-bold text-base sm:text-lg leading-snug">{{ f.animal }}</span>
                 </div>
             </router-link>
         </li>

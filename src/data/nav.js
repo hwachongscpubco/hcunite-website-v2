@@ -20,10 +20,10 @@ export const councilYears = [
 ]
 
 export const faculties = [
-  { key: 'apollo', name: 'Apollo', animal: 'The Bull', to: '/apollo' },
-  { key: 'ares', name: 'Ares', animal: 'The Horse', to: '/ares' },
-  { key: 'artemis', name: 'Artemis', animal: 'The Wolf', to: '/artemis' },
-  { key: 'athena', name: 'Athena', animal: 'The Owl', to: '/athena' },
+  { key: 'apollo', name: 'Apollo', animal: 'Apollo: God of the Sun', to: '/apollo' },
+  { key: 'ares', name: 'Ares', animal: 'Ares: God of War', to: '/ares' },
+  { key: 'artemis', name: 'Artemis', animal: 'Artemis: Goddess of the Hunt', to: '/artemis' },
+  { key: 'athena', name: 'Athena', animal: 'Athena: Goddess of Wisdom', to: '/athena' },
 ]
 
 export const socials = [

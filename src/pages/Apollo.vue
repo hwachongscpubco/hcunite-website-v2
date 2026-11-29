@@ -12,7 +12,7 @@
     hero-image="/images/Apollo/apollo_photo.jpg"
     hero-position="50% 45%"
     accent-class="bg-apollo"
-    animal-title="The Bull"
+    animal-title="Apollo: God of the Sun"
     animal-image="/images/Apollo/apollo.jpg"
     faculty="apollo"
     :events="events"

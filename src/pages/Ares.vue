@@ -12,7 +12,7 @@
     hero-image="/images/Ares/ares_photo.jpg"
     hero-position="50% 65%"
     accent-class="bg-ares"
-    animal-title="The Horse"
+    animal-title="Ares: God of War"
     animal-image="/images/Ares/ares.png"
     faculty="ares"
     :events="events"

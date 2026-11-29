@@ -12,7 +12,7 @@
     hero-image="/images/Athena/athena_photo.jpg"
     hero-position="50% 78%"
     accent-class="bg-athena"
-    animal-title="The Owl"
+    animal-title="Athena: Goddess of Wisdom"
     animal-image="/images/Athena/athena.png"
     faculty="athena"
     :events="events"

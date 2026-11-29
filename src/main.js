@@ -17,6 +17,7 @@ import { createPinia } from 'pinia'
 import { createRouter, createWebHistory } from 'vue-router'
 
 import Home from './pages/Home.vue'
+import Council53 from './pages/Council53.vue'
 import Council52 from './pages/Council52.vue'
 import Council51 from './pages/Council51.vue'
 import Council50 from './pages/Council50.vue'
@@ -35,6 +36,7 @@ import Leaders from "./pages/Leaders.vue"
 
 const routes = [
     { path: '/', component: Home },
+    { path: '/council53', component: Council53, meta: { title: '53rd HCSC', hero: true } },
     { path: '/council52', component: Council52, meta: { title: '52nd HCSC', hero: true } },
     { path: '/council51', component: Council51, meta: { title: '51st HCSC', hero: true } },
     { path: '/council50', component: Council50, meta: { title: '50th HCSC', hero: true } },

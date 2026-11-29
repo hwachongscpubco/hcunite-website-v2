@@ -2,8 +2,8 @@
 // than the homepage is reached from here (and the footer, which reuses
 // this list). `external: true` entries open in a new tab.
 export const menuItems = [
-  { label: '52nd HCSC', to: '/council52' },
-  { label: 'Council Archives', to: '/council51' },
+  { label: '53rd HCSC', to: '/council53' },
+  { label: 'Council Archives', to: '/council52' },
   { label: 'Faculties', to: '/faculties' },
   { label: 'Common Room', to: '/common' },
   { label: 'Student Leader Groups', to: '/leaders' },
@@ -12,6 +12,7 @@ export const menuItems = [
 
 // Council years, newest first — the year switcher on every council page.
 export const councilYears = [
+  { label: '53rd', to: '/council53' },
   { label: '52nd', to: '/council52' },
   { label: '51st', to: '/council51' },
   { label: '50th', to: '/council50' },

@@ -6,6 +6,7 @@ export const menuItems = [
   { label: 'Council Archives', to: '/council52' },
   { label: 'Faculties', to: '/faculties' },
   { label: 'Common Room', to: '/common' },
+  { label: 'Banner Painting Area', to: '/bpa' },
   { label: 'Student Leader Groups', to: '/leaders' },
   { label: 'CCAs', to: 'https://hwachongccas.wixsite.com/ccawebsite', external: true },
 ]

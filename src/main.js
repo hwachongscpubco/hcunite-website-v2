@@ -32,6 +32,7 @@ import Elections from "./pages/Elections.vue"
 import Candidates from "./pages/Candidates53.vue"
 import Links from "./pages/Links.vue"
 import Common from "./pages/Common.vue"
+import BannerPainting from "./pages/BannerPainting.vue"
 import Leaders from "./pages/Leaders.vue"
 
 const routes = [
@@ -53,6 +54,7 @@ const routes = [
     { path: '/candidates53', component: Candidates, meta: { title: 'Candidates', plain: true } },
     { path: '/links', component: Links, meta: { title: 'Links', plain: true } },
     { path: '/common', component: Common, meta: { title: 'Common Room', hero: true } },
+    { path: '/bpa', component: BannerPainting, meta: { title: 'Banner Painting', hero: true, tone: 'dark' } },
     { path: '/leaders', component: Leaders, meta: { title: 'Student Leaders', plain: true } },
 ]
 

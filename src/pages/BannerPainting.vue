@@ -2,8 +2,7 @@
   BannerPainting.vue — the Banner Painting Area page (/bpa): a blurb,
   its protocol as a categorised rules list (edit `guidelines` below),
   then links to the booking schedule and booking form.
-  The hero is a black placeholder until a photo of the area is taken
-  (replace public/images/bpa/bpa_hero.jpg).
+  The hero photo is public/images/bpa/bpa_hero.jpg.
 -->
 <script setup>
 import { ref } from 'vue'

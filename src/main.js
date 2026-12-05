@@ -54,7 +54,7 @@ const routes = [
     { path: '/candidates53', component: Candidates, meta: { title: 'Candidates', plain: true } },
     { path: '/links', component: Links, meta: { title: 'Links', plain: true } },
     { path: '/common', component: Common, meta: { title: 'Common Room', hero: true } },
-    { path: '/bpa', component: BannerPainting, meta: { title: 'Banner Painting', hero: true, tone: 'dark' } },
+    { path: '/bpa', component: BannerPainting, meta: { title: 'Banner Painting', hero: true } },
     { path: '/leaders', component: Leaders, meta: { title: 'Student Leaders', plain: true } },
 ]
 

@@ -19,4 +19,7 @@ export const otherLinks = [
   { title: 'Morning Mumbles Submission', description: 'Give us your best quotes, jokes, and fun facts!', href: 'https://forms.gle/WpAKoZZykVryihYs7' },
   { title: 'Loaning of Council Room Items', description: 'For when you need to loan something from us!', href: 'https://docs.google.com/forms/d/e/1FAIpQLSdhGFq9QJrUBaAeveHa9IqLYkKnmk5Zfn8k0Kwj4foE1Bl_XA/viewform' },
   { title: 'Common Room Booking', description: 'Book the Common Room for your event', href: 'https://docs.google.com/forms/d/e/1FAIpQLSezWSornwTlAZ2K9tFl0ZVk8rZXDrhThNeulpLoXapol0ywNQ/viewform?usp=sharing&ouid=105980804582763504075' },
+  { title: 'Banner Painting Area Booking', description: 'Book the Banner Painting Area', href: 'https://forms.gle/3id4FeXT8uxi8ZxA7' },
+  { title: 'Banner Painting Area Protocol', description: 'Read this before using the Banner Painting Area', href: 'https://docs.google.com/document/d/1lQuv94lKmnoN91K1i4CXq-mEKbRYy2BlK4zk1O2PMIg/edit?tab=t.0' },
+  { title: 'Banner Painting Area Schedule', description: 'Check when the Banner Painting Area is booked', href: 'https://docs.google.com/spreadsheets/d/1MFt4g6omKaE9zGMLJWT5sS9BvMcE4GSZ4kkvrRMJ6dQ/edit?gid=1485332281#gid=1485332281' },
 ]

@@ -6,15 +6,16 @@
     1. WELCOME TO (light) — the council picture, SCHOOL LINKS / OTHERS
     2. SODACHE (dark, #sodache) — the SODACHE picture. Its SO/DA/CHE
        title rides up with it, then sticks to the top over the list.
-  The list (#sodache-list) shows the active tab's songs, dances or
-  cheers as cards (SodacheItem.vue), filtered by the Search field
+  The list (#sodache-list) stacks the songs, dances and cheers
+  (#sodache-song/-dance/-cheer) one after another as cards; a letter
+  scrolls to its part, and the lit letter follows the scroll. Cards are (SodacheItem.vue), filtered by the Search field
   (inline below lg; on lg+ it's part of SiteHeader.vue, under "More
   about us"). Content lives in data/sodache.js.
   HCUNITE and "More about us" are the site's fixed chrome (App.vue),
   over both screens.
 -->
 <script setup>
-import { computed } from 'vue'
+import { computed, watch } from 'vue'
 import HeroPicture from '../components/HeroPicture.vue'
 import SodacheItem from '../components/SodacheItem.vue'
 import { sodache } from '../data/sodache'
@@ -31,12 +32,25 @@ const tabs = [
   { key: 'cheer', text: 'CHE', color: 'var(--color-cheer)' },
 ]
 
+// SO, DA and CHE are stacked one after another under the picture; a
+// letter scrolls to its section, just under the sticky SODACHE title.
 function pickSection(key) {
-  sodacheStore.activeSection = key
-  ui.search = ''
-  const list = document.getElementById('sodache-list')
-  if (list) window.scrollTo({ top: list.getBoundingClientRect().top + window.scrollY, behavior: 'smooth' })
+  const el = document.getElementById(`sodache-${key}`)
+  if (!el) return
+  const headerH = Math.min(136, Math.max(92, ui.vw * 0.094))
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - headerH, behavior: 'smooth' })
 }
+
+// The lit letter follows whichever section is under the title.
+watch(() => [ui.scrollY, ui.vh], () => {
+  const line = Math.min(136, Math.max(92, ui.vw * 0.094)) + 40
+  let current = 'song'
+  for (const tab of tabs) {
+    const el = document.getElementById(`sodache-${tab.key}`)
+    if (el && el.getBoundingClientRect().top <= line) current = tab.key
+  }
+  sodacheStore.activeSection = current
+})
 
 // The SODACHE title's backdrop only shows once the list (not the
 // picture) is running under it. Screens are 100svh, at least 480px.
@@ -49,15 +63,16 @@ const overList = computed(() => {
 const SECTION_LABEL = { song: 'songs', dance: 'dances', cheer: 'cheers' }
 const section = computed(() => sodacheStore.activeSection)
 const query = computed(() => ui.search.trim().toLowerCase())
-const items = computed(() => {
-  const all = sodache[section.value]
+const SECTION_NAME = { song: 'Songs', dance: 'Dances', cheer: 'Cheers' }
+function itemsFor(key) {
+  const all = sodache[key]
   if (!query.value) return all
   return all.filter((item) =>
-    [item.title, item.composer, item.artist, section.value === 'song' && item.description].some(
+    [item.title, item.composer, item.artist, key === 'song' && item.description].some(
       (text) => text && text.toLowerCase().includes(query.value),
     ),
   )
-})
+}
 </script>
 
 <template>
@@ -131,17 +146,15 @@ const items = computed(() => {
         <input v-model="ui.search" type="search" placeholder="Search" aria-label="Search SODACHE" class="search-input">
       </div>
 
-      <Transition name="fade" mode="out-in">
-        <div :key="section">
-          <div class="grid grid-cols-2 lg:grid-cols-3 gap-x-[clamp(12px,2.1vw,30px)] gap-y-10">
-            <SodacheItem v-for="item in items" :key="item.title" :item="item" :describe="section === 'song'" />
-          </div>
-
-          <p v-if="!items.length" class="text-soft py-16">
-            No {{ SECTION_LABEL[section] }} match “{{ ui.search }}”.
-          </p>
+      <div v-for="tab in tabs" :id="`sodache-${tab.key}`" :key="tab.key" class="sodache-part">
+        <h3 class="mb-8 font-inter font-light uppercase tracking-[0.12em] text-sm" :style="{ color: tab.color }">{{ SECTION_NAME[tab.key] }}</h3>
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-x-[clamp(12px,2.1vw,30px)] gap-y-10">
+          <SodacheItem v-for="item in itemsFor(tab.key)" :key="item.title" :item="item" :describe="tab.key === 'song'" />
         </div>
-      </Transition>
+        <p v-if="!itemsFor(tab.key).length" class="text-soft py-8">
+          No {{ SECTION_LABEL[tab.key] }} match “{{ ui.search }}”.
+        </p>
+      </div>
     </section>
   </div>
 </template>
@@ -155,6 +168,9 @@ const items = computed(() => {
   height: var(--header-h);
   -webkit-mask-image: linear-gradient(#000 86%, transparent);
   mask-image: linear-gradient(#000 86%, transparent);
+}
+.sodache-part + .sodache-part {
+  margin-top: 6rem;
 }
 .list {
   padding-top: calc(var(--header-h) + 2rem);

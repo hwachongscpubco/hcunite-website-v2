@@ -408,7 +408,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="nse">
-        <img src="/images/53rd/53rd_NSE.jpg" alt="The Non-Standing Executive Committee (NSE)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_NSE_main.jpg" alt="The Non-Standing Executive Committee (NSE)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Non-Standing Executive Committee (NSE)</h2>
             <div class="split-text">
@@ -428,7 +428,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="ecaco">
-        <img src="/images/53rd/53rd_EcaCo.jpg" alt="The Extended Council Attaché Committee (ECACo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_EcaCo_main.jpg" alt="The Extended Council Attaché Committee (ECACo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Extended Council Attaché Committee (ECACo)</h2>
             <div class="split-text">
@@ -450,7 +450,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="pubco">
-        <img src="/images/53rd/53rd_PubCo.jpg" alt="The Publications and Publicity Committee (PubCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_PubCo_main.jpg" alt="The Publications and Publicity Committee (PubCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Publications and Publicity Committee (PubCo)</h2>
             <div class="split-text">
@@ -471,7 +471,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="secco">
-        <img src="/images/53rd/53rd_SecCo.jpg" alt="The Student Engagement and Culture Committee (SECCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_SecCo_main.jpg" alt="The Student Engagement and Culture Committee (SECCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Student Engagement and Culture Committee (SECCo)</h2>
             <div class="split-text">
@@ -492,7 +492,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="snr">
-        <img src="/images/53rd/53rd_SnR.jpg" alt="The Social and Relations Committee (SnR)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_SnR_main.jpg" alt="The Social and Relations Committee (SnR)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Social and Relations Committee (SnR)</h2>
             <div class="split-text">
@@ -515,7 +515,7 @@ const councillors = {
     <div class="section-divider"></div>
 
     <section ref="welco">
-        <img src="/images/53rd/53rd_WelCo.jpg" alt="The Welfare Committee (WelCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
+        <img src="/images/53rd/53rd_WelCo_main.jpg" alt="The Welfare Committee (WelCo)" loading="lazy" class="w-full max-h-[80vh] object-cover object-[50%_25%]">
         <div class="split mt-10">
             <h2>The Welfare Committee (WelCo)</h2>
             <div class="split-text">
